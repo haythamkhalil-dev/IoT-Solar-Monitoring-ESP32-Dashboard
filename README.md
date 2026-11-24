@@ -125,7 +125,7 @@ graph TB
 
 ## 🌟 Live Demo
 
-🔗 **[View Live Dashboard](https://haytham-m-khalil.github.io/IoT-Solar-Monitoring-ESP32-Dashboard/)**
+🔗 **[View Live Dashboard](https://haythamkhalil.dev/IoT-Solar-Monitoring-ESP32-Dashboard/)**
 
 > Might stop working when unlinking Firebase backend from this public repo
 
